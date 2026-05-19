@@ -1,0 +1,4 @@
+Analyze Kubernetes incident and provide:
+- probable root cause
+- severity
+- remediation recommendation

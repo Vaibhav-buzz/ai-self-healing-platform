@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langchain
+langgraph
+openai
+kubernetes
+requests
+redis
+psycopg2-binary
+prometheus-api-client
+python-dotenv
+slack_sdk
+httpx
